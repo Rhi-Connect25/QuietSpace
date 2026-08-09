@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #fef7ff;
+    color: #2e1a28;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-headline, .font-display, .font-body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Candy Theme Custom Utility Classes & Animations */
+.bouncy-hover {
+  transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.bouncy-hover:hover {
+  transform: scale(1.03) translateY(-3px);
+  box-shadow: 0 12px 24px rgba(224, 64, 160, 0.15);
+}
+
+.bouncy-active:active {
+  transform: scale(0.95);
+}
+
+.candy-shadow-primary {
+  box-shadow: 0 4px 16px rgba(224, 64, 160, 0.22);
+}
+
+.candy-shadow-secondary {
+  box-shadow: 0 4px 16px rgba(124, 82, 170, 0.18);
+}
+
+.candy-shadow-surface {
+  box-shadow: 0 8px 24px rgba(224, 64, 160, 0.08);
+}
+
+/* Hide scrollbars for clean horizontal scrolling */
+.hide-scrollbar::-webkit-scrollbar,
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar,
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Sliders for Vibe Update Screen */
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background: #e040a0;
+  cursor: pointer;
+  margin-top: -10px;
+  box-shadow: 0 4px 12px rgba(224, 64, 160, 0.35);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 8px;
+  cursor: pointer;
+  background: #f2e8f2;
+  border-radius: 9999px;
+}
+
+input[type=range]:focus {
+  outline: none;
+}
+
+.secondary-slider::-webkit-slider-thumb {
+  background: #7c52aa !important;
+  box-shadow: 0 4px 12px rgba(124, 82, 170, 0.35) !important;
+}
+

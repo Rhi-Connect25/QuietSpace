@@ -1,0 +1,6 @@
+{
+  "name": "QuietSpace",
+  "description": "Find, save, and share quiet focus spots, cafes, libraries, and study hubs with real-time vibe updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
